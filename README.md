@@ -38,7 +38,7 @@ The solution leverages state-of-the-art deep learning techniques to analyze both
 
 1. **Clone the repository**
 ```bash
-git clone <repository-url>
+git clone https://github.com/Aditya-Ranjan1234/Amazon-ML-Challenge-2025.git
 cd smart-product-pricing
 ```
 
